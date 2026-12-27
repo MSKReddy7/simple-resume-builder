@@ -5,7 +5,7 @@ import axios from "axios";
 
 // const BASE_URL = "https://simple-resume-builder-api.onrender.com/api/validate";
 
-const BASE_URL = "https://simple-resume-builder-api.vercel.app/api/validate"
+const BASE_URL = "https://simple-resume-builder-apis.vercel.app/api/validate"
 
 const postRequest = async (endpoint, data) => {
     try {
